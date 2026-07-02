@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虚拟环境（不要把 venv 提交进仓库）
+.venv/
+venv/
+env/
+ENV/
+
+# 若虚拟环境直接建在项目根目录（PyCharm 常见）
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 运行产物（脚本每次可重新生成）
+output/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地环境变量（如有）
+.env
+.env.*
+
+# 日志与临时文件
+*.log
+*.tmp
+~$*.xlsx
